@@ -4,8 +4,8 @@
 
 This HLD outlines an enterprise-grade RAG platform designed to support multiple business use cases through reusable, independently scalable services and domain-specific configurations.
 
-As a product leader, the focus is on delivering a secure, reliable and extensible platform that enables downstream teams to launch use cases faster without rebuilding core RAG capabilities. Shared services such as document ingestion, retrieval, vector indexing, guardrails and evaluation are designed for reuse, while domain-specific requirements are managed through configurable policies, metadata and prompts.
-The ultimate objective is on building a platform that balances **business value, customer experience, scalability, cost efficiency and responsible AI**.
+As a Data Product Engineernig leader, the focus is on delivering a secure, reliable and extensible platform that enables downstream teams to launch use cases faster without rebuilding core RAG capabilities. Shared services such as document ingestion, retrieval, vector indexing, guardrails and evaluation are designed for reuse, while domain-specific requirements are managed through configurable policies, metadata and prompts.
+The ultimate objective is on building a platform that balances **business value, customer experience, engineering system design,scalability, cost efficiency and responsible AI**.
 
 Key design principles include:
 
