@@ -4,7 +4,7 @@
 
 ## Why I Built This
 
-As a Product Manager working with data-driven platforms and exploring emerging AI capabilities, I wanted to go beyond understanding Generative AI at a conceptual, product-strategy or architecture level. I wanted to get hands-on with how a GenAI application is put together: how its components work, how they interact, and how technical choices influence the experience and quality delivered to users.
+As a Data Product Engineering Leader working on data-driven platforms and exploring emerging AI capabilities, I wanted to go beyond understanding Generative AI at a conceptual, strategy or architecture level. I wanted to get hands-on with how a GenAI application is put together: how its components work, how they interact, and how technical choices influence the experience and quality delivered to users.
 
 I chose **Legal Document Intelligence** as a sample use case and used it to explore the end-to-end building blocks of a RAG application — from document ingestion and chunking to embeddings, hybrid retrieval, reranking, LLM-based answer generation, guardrails and evaluation.
 
